@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Manasa1711">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B45BCF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Graduate+(2026);Machine+Learning+%2B+DevOps+Enthusiast;I+build+AI-powered+web+apps;Kubernetes+%7C+Prometheus+%7C+Grafana" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B45BCF&center=true&vCenter=true&width=600&lines=Excited+to+start+my+tech+career+%F0%9F%9A%80;B.Tech+CSE+Graduate+(2026);Machine+Learning+%2B+DevOps+Enthusiast;I+build+AI-powered+web+apps;Open+to+any+tech+stack+%E2%80%94+ready+to+learn+%26+build" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,12 +20,13 @@
 
 ### 🙋‍♀️ About Me
 
+- 🚀 **Excited to start my career in tech** and ready to work with any tech stack
 - 🎓 **B.Tech in Computer Science & Engineering** (2026)
 - 🤖 I work on **Machine Learning**, **Data Analytics** and **DevOps**
 - ☸️ I deploy and monitor apps with **Docker, Kubernetes, Prometheus & Grafana**
 - 🌐 I build **AI-powered web apps** with JavaScript
-- 🌱 Currently learning: **MLOps, cloud & Generative AI**
-- 💼 **Open to opportunities** in Data Science, DevOps & Software Engineering
+- 🌱 **Open to any tech stack**: I pick up new tools fast and I'm ready to learn whatever the project needs
+- 💼 **Open to opportunities** in any tech role, ready to learn and deliver from day one
 
 ---
 
@@ -39,7 +40,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
-
 **Data & ML**
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
